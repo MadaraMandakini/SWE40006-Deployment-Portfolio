@@ -1,0 +1,35 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+	<Fragment>
+		<ComponentGroup Id="ExampleComponents" Directory="INSTALLFOLDER">
+
+			<Component>
+				<File Source="TaskTrackerApp.exe" />
+			</Component>
+
+			<Component>
+				<File Source="Newtonsoft.Json.dll" />
+			</Component>
+
+			<Component>
+				<File Source="Humanizer.dll" />
+			</Component>
+
+			<Component>
+				<File Source="System.Memory.dll" />
+			</Component>
+
+			<Component>
+				<File Source="System.Buffers.dll" />
+			</Component>
+
+			<Component>
+				<File Source="System.Numerics.Vectors.dll" />
+			</Component>
+
+			<Component>
+				<File Source="System.Runtime.CompilerServices.Unsafe.dll" />
+			</Component>
+
+		</ComponentGroup>
+	</Fragment>
+</Wix>
